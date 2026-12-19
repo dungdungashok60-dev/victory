@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Victory flower shop — browse seasonal bouquets and create an order enquiry.">
+<meta name="theme-color" content="#f7f5ec">
+<title>Victory — Flowers for every season</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#collection">Skip to flowers</a>
+<div class="notice">Preview catalogue · Sample prices and arrangements</div>
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="Victory home"><span class="flower-mark" aria-hidden="true">✿</span><span>Victory<small>F L O W E R S</small></span></a>
+    <button id="menu" class="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#collection">Shop flowers</a><a href="#occasions">Occasions</a><a href="#about">Our shop</a></nav>
+    <button class="bag-button" id="open-cart" aria-label="Open shopping bag">Bag <span id="count">0</span></button>
+  </div>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-inner">
+      <p class="eyebrow">VICTORY FLOWER SHOP</p>
+      <h1>Let flowers<br>say it <em>beautifully.</em></h1>
+      <p>From small gestures to special celebrations, find blooms that make every moment feel a little brighter.</p>
+      <a class="primary" href="#collection">Explore the collection</a>
+    </div>
+  </div>
+  <div class="hero-image photo photo-blush" role="img" aria-label="Illustrative bouquet of blush pink roses and delicate greenery"></div>
+</section>
+<section class="occasions wrap" id="occasions" aria-label="Shop by occasion">
+  <div><p class="eyebrow">FLOWERS FOR EVERY MOMENT</p><h2>What's the occasion?</h2></div>
+  <div class="occasion-list">
+    <button data-occasion="Birthday"><span aria-hidden="true">✿</span> Birthdays</button>
+    <button data-occasion="Romance"><span aria-hidden="true">♡</span> Love &amp; romance</button>
+    <button data-occasion="Celebration"><span aria-hidden="true">✧</span> Celebrations</button>
+    <button data-occasion="Everyday"><span aria-hidden="true">❋</span> Just because</button>
+  </div>
+</section>
+<section class="wrap collection" id="collection">
+  <div class="section-head"><div><p class="eyebrow">THE FLOWER COLLECTION</p><h2>Find your perfect blooms.</h2></div><p>Choose a bouquet and add it to your bag.<br>Final stock and prices are confirmed by the shop.</p></div>
+  <div class="filters">
+    <div class="pills" id="filters" role="group" aria-label="Filter flowers">
+      <button class="selected" data-filter="All" aria-pressed="true">All flowers</button><button data-filter="Birthday" aria-pressed="false">Birthday</button><button data-filter="Romance" aria-pressed="false">Romance</button><button data-filter="Celebration" aria-pressed="false">Celebration</button><button data-filter="Everyday" aria-pressed="false">Everyday</button>
+    </div>
+    <label class="sort-label">Sort <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+  </div>
+  <p id="results-count" class="results-count" aria-live="polite"></p>
+  <div id="products" class="product-grid"></div>
+  <noscript>Please enable JavaScript to browse the interactive collection and use your bag.</noscript>
+</section>
+<section class="story" id="about">
+  <div class="wrap story-inner">
+    <div class="story-photo photo photo-lily" role="img" aria-label="Illustrative white lily and rose arrangement"></div>
+    <div class="story-copy"><p class="eyebrow">ABOUT VICTORY</p><h2>Life is better<br><em>in bloom.</em></h2><p>Victory is a family flower shop. Our collection celebrates the natural beauty of flowers, with ideas for thoughtful gifts, joyful gatherings and memorable occasions.</p><p>Build a bouquet enquiry from the collection. The shop will confirm flower availability, final prices and collection or delivery arrangements before accepting an order.</p><a href="#collection" class="text-link">Discover our flowers</a></div>
+  </div>
+</section>
+</main>
+<footer class="wrap footer">
+  <a class="logo" href="#home"><span class="flower-mark" aria-hidden="true">✿</span><span>Victory<small>F L O W E R S</small></span></a>
+  <p>Flower arrangements for life's little and big moments.</p>
+  <nav aria-label="Footer navigation"><a href="#collection">Shop flowers</a><a href="#about">About</a><button id="footer-cart">Shopping bag</button></nav>
+  <p class="footer-note">Illustrative catalogue and prices. No payment is collected on this website.</p>
+</footer>
+<dialog id="cart" aria-labelledby="cart-title">
+  <div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Shopping bag</h2></div><button id="close-cart" class="close" aria-label="Close shopping bag">×</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-bottom">
+    <label for="note">Optional bouquet request</label><textarea id="note" rows="2" maxlength="300" placeholder="Preferred colours or occasion"></textarea>
+    <div class="subtotal"><span>Estimated subtotal</span><strong id="total">₹0</strong></div>
+    <p class="cart-disclaimer">Sample prices. Availability, delivery and final total must be confirmed by Victory.</p>
+    <button class="primary full" id="copy-order">Copy order enquiry</button>
+    <button class="secondary full" id="download-order">Download order enquiry</button>
+    <a class="primary full" id="whatsapp" target="_blank" rel="noopener noreferrer" hidden>Enquire on WhatsApp</a>
+    <p id="cart-feedback" role="status"></p>
+  </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
