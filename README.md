@@ -19,3 +19,10 @@ Extract the ZIP, then double-click index.html. Keep all files together.
 - Remove the preview notice only after the real catalogue is confirmed.
 
 The bag stores quantities in the visitor's browser only. It does not store or transmit personal customer information.
+
+## Version 2: Garden flowers
+Six provided flower photos have been added to the top of the catalogue. Their descriptive names are provisional and price is on request until confirmed. The shopping bag includes them in enquiries but excludes their unknown prices from the subtotal. The original illustrative bouquet catalogue remains.
+
+To update an existing Victory GitHub repository, upload every extracted file at the repository root, commit the changes, and wait for Pages to redeploy. If you've made custom changes since the first version, merge them before uploading.
+
+Only publish photos that your mother owns or has permission to use.

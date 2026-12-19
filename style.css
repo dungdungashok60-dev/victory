@@ -4,3 +4,15 @@ dialog{border:none;background:var(--paper);color:var(--deep);position:fixed;inse
 @media(max-width:850px){.wrap{width:calc(100% - 40px)}.nav nav{gap:14px}.nav{gap:12px}.hero{min-height:480px}.hero-text{padding:40px 25px}.occasions{align-items:flex-start;flex-direction:column}.occasion-list{justify-content:start}.product-grid{grid-template-columns:repeat(2,1fr);gap:16px}.story-inner{gap:30px}.footer{grid-template-columns:1fr 1fr}.footer>p:not(.footer-note){grid-column:1/-1;grid-row:2}.footer nav{grid-row:1;grid-column:2}}
 @media(max-width:600px){.wrap{width:calc(100% - 32px)}.nav{height:68px}.logo{font-size:29px;gap:5px}.flower-mark{font-size:32px}.menu-button{display:block;margin-left:auto;padding:7px 11px;font-size:13px}.bag-button{padding:7px 11px;font-size:13px}.nav nav{display:none;position:absolute;inset:68px 0 auto;background:var(--cream);padding:16px 22px;border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start}.nav nav.open{display:flex}.hero{grid-template-columns:1fr;min-height:0}.hero-text{padding:44px 24px}.hero h1{font-size:clamp(3.4rem,12vw,4.5rem)}.hero-image{min-height:0;aspect-ratio:1/1}.hero-text p:not(.eyebrow){font-size:16px}.occasions{padding:25px 0}.occasion-list{gap:6px}.occasion-list button{padding:7px 10px;font-size:13px}.collection{padding-block:48px}.section-head{align-items:flex-start;flex-direction:column;gap:12px}.product-grid{gap:12px}.product-content{padding:11px}.product h3{font-size:21px}.product-desc{font-size:13px}.product-bottom{flex-direction:column;align-items:stretch}.price{font-size:17px}.add{width:100%;padding:9px 6px}.pills{gap:5px}.pills button{font-size:13px;padding:7px 11px}.story-inner{grid-template-columns:1fr;gap:24px}.story{padding:30px 0}.footer{gap:15px}.footer nav{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Individual uploaded photos, shown without distortion. */
+.photo-pastel,.photo-waterlily,.photo-white,.photo-purple,.photo-meadow,.photo-coral{background-size:cover;background-position:center}
+.photo-pastel{background-image:url('flower-pastel.webp')}
+.photo-waterlily{background-image:url('flower-waterlily.webp')}
+.photo-white{background-image:url('flower-white.webp')}
+.photo-purple{background-image:url('flower-purple.webp')}
+.photo-meadow{background-image:url('flower-meadow.jpg')}
+.photo-coral{background-image:url('flower-coral.webp');background-position:center 30%}
+.quote-note{font-size:13px;color:var(--olive);margin:8px 0 0;font-weight:600}
+.cart-row>strong{font-size:13px;max-width:76px;text-align:right}
+.price{font-size:clamp(.9rem,1.6vw,1.15rem)}

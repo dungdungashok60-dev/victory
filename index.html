@@ -10,7 +10,7 @@
 </head>
 <body>
 <a class="skip" href="#collection">Skip to flowers</a>
-<div class="notice">Preview catalogue · Sample prices and arrangements</div>
+<div class="notice">Preview catalogue · New garden flowers and sample bouquets</div>
 <header class="header">
   <div class="wrap nav">
     <a class="logo" href="#home" aria-label="Victory home"><span class="flower-mark" aria-hidden="true">✿</span><span>Victory<small>F L O W E R S</small></span></a>
@@ -41,10 +41,10 @@
   </div>
 </section>
 <section class="wrap collection" id="collection">
-  <div class="section-head"><div><p class="eyebrow">THE FLOWER COLLECTION</p><h2>Find your perfect blooms.</h2></div><p>Choose a bouquet and add it to your bag.<br>Final stock and prices are confirmed by the shop.</p></div>
+  <div class="section-head"><div><p class="eyebrow">THE FLOWER COLLECTION</p><h2>Find your perfect blooms.</h2></div><p>Choose flowers and add them to your bag.<br>Final stock and prices are confirmed by the shop.</p></div>
   <div class="filters">
     <div class="pills" id="filters" role="group" aria-label="Filter flowers">
-      <button class="selected" data-filter="All" aria-pressed="true">All flowers</button><button data-filter="Birthday" aria-pressed="false">Birthday</button><button data-filter="Romance" aria-pressed="false">Romance</button><button data-filter="Celebration" aria-pressed="false">Celebration</button><button data-filter="Everyday" aria-pressed="false">Everyday</button>
+      <button class="selected" data-filter="All" aria-pressed="true">All flowers</button><button data-filter="Garden flowers" aria-pressed="false">Garden flowers</button><button data-filter="Birthday" aria-pressed="false">Birthday</button><button data-filter="Romance" aria-pressed="false">Romance</button><button data-filter="Celebration" aria-pressed="false">Celebration</button><button data-filter="Everyday" aria-pressed="false">Everyday</button>
     </div>
     <label class="sort-label">Sort <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
   </div>
@@ -63,15 +63,15 @@
   <a class="logo" href="#home"><span class="flower-mark" aria-hidden="true">✿</span><span>Victory<small>F L O W E R S</small></span></a>
   <p>Flower arrangements for life's little and big moments.</p>
   <nav aria-label="Footer navigation"><a href="#collection">Shop flowers</a><a href="#about">About</a><button id="footer-cart">Shopping bag</button></nav>
-  <p class="footer-note">Illustrative catalogue and prices. No payment is collected on this website.</p>
+  <p class="footer-note">Photos and illustrative bouquet designs; availability and prices to be confirmed. No payment is collected on this website.</p>
 </footer>
 <dialog id="cart" aria-labelledby="cart-title">
   <div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Shopping bag</h2></div><button id="close-cart" class="close" aria-label="Close shopping bag">×</button></div>
   <div id="cart-items" class="cart-items"></div>
   <div class="cart-bottom">
     <label for="note">Optional bouquet request</label><textarea id="note" rows="2" maxlength="300" placeholder="Preferred colours or occasion"></textarea>
-    <div class="subtotal"><span>Estimated subtotal</span><strong id="total">₹0</strong></div>
-    <p class="cart-disclaimer">Sample prices. Availability, delivery and final total must be confirmed by Victory.</p>
+    <div class="subtotal"><span>Priced items subtotal</span><strong id="total">₹0</strong></div>
+    <p class="quote-note" id="quote-note" hidden>Some flowers are price on request. Their prices are not included in the subtotal.</p><p class="cart-disclaimer">Sample prices. Availability, delivery and final total must be confirmed by Victory.</p>
     <button class="primary full" id="copy-order">Copy order enquiry</button>
     <button class="secondary full" id="download-order">Download order enquiry</button>
     <a class="primary full" id="whatsapp" target="_blank" rel="noopener noreferrer" hidden>Enquire on WhatsApp</a>
